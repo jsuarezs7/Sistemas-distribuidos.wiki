@@ -1,7 +1,7 @@
 ***
 # **MODELO CONCEPTUAL**
 
-* [Descripción del proyecto](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Enunciado-del-proyecto)
+* [Descripción del proyecto](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Descripcion-del-proyecto)
 * [Modelo conceptual](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Modelo-conceptual)
 
 ***
