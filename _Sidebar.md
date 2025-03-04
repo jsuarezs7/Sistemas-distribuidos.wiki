@@ -8,6 +8,7 @@
 # **ANALISIS**
 
 * [Requerimientos](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Requerimientos)
+* [Requerimientos](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Casos-de-uso)
 
 ***
 # **DISEÑOS UML DE LA SOLUCION**
