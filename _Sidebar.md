@@ -13,6 +13,6 @@
 ***
 # **DISEÑOS UML DE LA SOLUCION**
 
-* [Diagrama Casos De Uso](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Diagrama-Casos-De-Uso)
+* [Diagrama de componentes](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Diagrama-de-componentes)
 * [Diagrama De Clases](https://github.com/jsuarezs7/Sistemas-distribuidos/wiki/Diagrama-De-Clases)
 
